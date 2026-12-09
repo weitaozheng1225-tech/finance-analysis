@@ -1,14 +1,14 @@
 {
   "as_of": "2026-12-09",
-  "checked_at": "2026-12-09T06:16:49.711531+00:00",
+  "checked_at": "2026-12-09T21:56:18.942830+00:00",
   "detected": false,
   "triggers": [],
   "news": {
     "found": false,
     "events": [],
-    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqfRxjCEmVtY2MHmJUDX, path: /v1/messages, type: invalid_request_error)"
+    "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chru5B1B9B4PCbQcYYR2J, path: /v1/messages, type: invalid_request_error)"
   },
   "ai_narrative": null,
-  "composite_stress": 4,
+  "composite_stress": 5,
   "stress_band": "warn"
 }
